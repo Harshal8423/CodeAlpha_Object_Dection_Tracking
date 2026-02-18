@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+numpy
+scipy
+filterpy
+deep-sort-realtime
+torch
+torchvision
+torchaudio
